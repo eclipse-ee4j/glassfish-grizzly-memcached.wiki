@@ -1,4 +1,3 @@
-# Performance Measurement
 
 ![get_32bytes](https://github.com/user-attachments/assets/e77b196b-5e2c-49ed-b20c-656a15ca5a55)
 ![get_64bytes](https://github.com/user-attachments/assets/ee65df61-46a4-48e8-ae19-bdf315b65c6c)
